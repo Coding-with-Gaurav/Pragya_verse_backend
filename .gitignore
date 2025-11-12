@@ -1,0 +1,87 @@
+# ============================
+# Python-specific ignores
+# ============================
+
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+env/
+.venv/
+ENV/
+env.bak/
+
+# Distribution / packaging
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# PyInstaller
+# Usually creates files in the dist/ folder
+*.manifest
+*.spec
+
+# Unit test / coverage reports
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+.hypothesis/
+.pytest_cache/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints
+
+# ============================
+# Project-specific ignores
+# ============================
+
+# Log and JSON result files
+*.log
+RESULT_DEMO*.json
+improvement_chart.json
+data.json
+song_db_dump.json
+
+# Uploaded user files
+uploads/
+
+# Static generated or temporary files
+static/audio/
+static/*.tmp
+
+# Local environment or IDE settings
+*.env
+.env.*
+.envrc
+.idea/
+.vscode/
+*.swp
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Temporary or demo files
+demo_setup.py
+chart.html
+test_recs.py
